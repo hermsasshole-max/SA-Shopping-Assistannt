@@ -8,7 +8,7 @@
     "start": "tsx server.ts",
     "build": "vite build",
     "cap:sync": "npx cap sync android",
-    "cap:assets": "npx capacitor-assets generate --android",
+    "cap:assets": "npx capacitor-assets generate --android --assetPath resources --iconBackgroundColor '#0B0F17' --splashBackgroundColor '#0B0F17'",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"
