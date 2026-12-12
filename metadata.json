@@ -1,0 +1,6 @@
+{
+  "name": "RandSense SA",
+  "description": "Offline-first South African grocery basket optimizer, till-slip shrinkflation auditor, loyalty barcode wallet, and municipal IBT prepaid electricity calculator.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
